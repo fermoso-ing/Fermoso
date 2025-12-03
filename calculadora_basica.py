@@ -5,6 +5,7 @@ def calculadora_basica():
             operador = input("Ingrese el operador (+, -, *, /): ")
             num2 = float(input("Ingrese el segundo número: "))
 
+#holaaa mundo
             if operador == '+':
                 print(f"El resultado es: {num1 + num2}")
             elif operador == '-':
